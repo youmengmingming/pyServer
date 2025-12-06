@@ -1,0 +1,8 @@
+*.pyc
+*.log
+*.db
+virtual_forces.db
+pythonInstall/python-3.12.9-amd64.exe
+pythonInstall/Python-3.12.9.tar.xz
+venv/
+data/
